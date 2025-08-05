@@ -1,0 +1,112 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.big-container {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 3px 3px 5px 5px rgb(195, 195, 195);
+  margin-top: 10%;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+}
+
+.header {
+  height: 80px;
+  width: 400px;
+  font-size: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo {
+  height: 40px;
+  border-radius: 10px;
+  font-size: 17px;
+  width: 250px;
+  padding-left: 20px;
+  margin-right: 10px;
+}
+
+.adtodo {
+  background-color: rgb(36, 36, 109);
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+  padding: 12px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.remove-check {
+  padding-left: 20px;
+  height: 40px;
+  cursor: pointer;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+
+.remove-check-button {
+  background-color: white;
+  height: 100%;
+  color: black;
+  font-size: 15px;
+  cursor: pointer;
+  width: 90px;
+  border: none;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container {
+  font-size: 20px;
+  padding: 0px 20px 0px 20px;
+  min-height: 250px;
+}
+
+div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.ctodo {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.checkbox {
+  zoom: 1.5;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+
+.remove {
+  background-color: white;
+  cursor: pointer;
+  border: none;
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
